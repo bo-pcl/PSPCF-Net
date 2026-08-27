@@ -1,8 +1,4 @@
-"""
---本代码有B站up主 "三维点云-小小武"提供,
---目前致力于学习三维点云的分类和分割、二维图像的目标检测和语义分割 以及比较前沿的模块技术。相关视频已经上传到B站，
---希望小伙伴们多多点赞支持，如果能充电支持就更好了，谢谢大家。
-"""
+
 import torch
 import torch.nn as nn
 from utils import farthest_point_sample, index_points, square_distance
